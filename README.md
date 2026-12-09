@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/icon-512.png" width="120" alt="PlaceShift logo"></p>
+﻿<p align="center"><img src="assets/icon-512.png" width="120" alt="PlaceShift logo"></p>
 
 # PlaceShift
 
@@ -50,4 +50,4 @@ PlaceShift collects no personal data. See [PRIVACY.md](PRIVACY.md).
 ## License
 MIT. See [LICENSE](LICENSE).
 
-Made by [SadiqTbh](https://sadiqtbh.dev).
+Made By Yeasin Arafat Sadiq ([SadiqTbh](https://sadiqtbh.dev/))

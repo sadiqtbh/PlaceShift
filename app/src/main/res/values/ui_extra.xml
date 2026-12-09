@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="launcher_bg">#FFFFFF</color>
+    <string name="realistic_title">Realistic speed</string>
+    <string name="realistic_sub">Varies by ±30%</string>
+    <string name="repeat_route">Repeat route</string>
+    <string name="float_sub">Use over other apps</string>
+    <string name="saved_places">Saved places</string>
+    <string name="tab_favorites">Favorites</string>
+    <string name="tab_recent">Recent</string>
+</resources>

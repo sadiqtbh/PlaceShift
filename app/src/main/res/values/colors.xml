@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#3355FF</color>
+    <color name="brand_primary_dark">#1B2C8F</color>
+    <color name="brand_navy">#0E1636</color>
+    <color name="brand_accent">#18C9A8</color>
+    <color name="brand_danger">#E5484D</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_soft">#F2F4FA</color>
+    <color name="text_primary">#121A33</color>
+    <color name="text_secondary">#5B6480</color>
+    <color name="icon_bg_start">#3355FF</color>
+    <color name="icon_bg_end">#0E1A5C</color>
+</resources>

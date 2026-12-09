@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- back half of the orbit ring -->
+    <group android:rotation="-16" android:pivotX="54" android:pivotY="62">
+        <path android:strokeColor="#995EF2D6" android:strokeWidth="3.5" android:strokeLineCap="round"
+            android:pathData="M24,62A30,10 0,0 1,84 62" />
+    </group>
+    <!-- pin -->
+    <group android:translateX="27.6" android:translateY="25.6" android:scaleX="2.2" android:scaleY="2.2">
+        <path android:fillColor="#FFFFFFFF"
+            android:pathData="M12,2C8.13,2 5,5.13 5,9c0,5.25 7,13 7,13s7,-7.75 7,-13c0,-3.87 -3.13,-7 -7,-7zM12,11.5c-1.38,0 -2.5,-1.12 -2.5,-2.5s1.12,-2.5 2.5,-2.5 2.5,1.12 2.5,2.5 -1.12,2.5 -2.5,2.5z" />
+    </group>
+    <path android:fillColor="#FF5EF2D6" android:pathData="M48.5,45.4a5.5,5.5 0 1,0 11,0a5.5,5.5 0 1,0 -11,0z" />
+    <!-- front half of the orbit ring + satellite -->
+    <group android:rotation="-16" android:pivotX="54" android:pivotY="62">
+        <path android:strokeColor="#FF5EF2D6" android:strokeWidth="3.5" android:strokeLineCap="round"
+            android:pathData="M84,62A30,10 0,0 1,24 62" />
+        <path android:fillColor="#FFFFFFFF" android:pathData="M80.5,62a3.5,3.5 0 1,0 7,0a3.5,3.5 0 1,0 -7,0z" />
+    </group>
+</vector>

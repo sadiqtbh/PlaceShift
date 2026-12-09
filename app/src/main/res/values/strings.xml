@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PlaceShift</string>
+    <string name="search_hint">Search a place or enter lat, lng</string>
+    <string name="mode_teleport">Teleport</string>
+    <string name="mode_jump">Jump Teleport</string>
+    <string name="mode_two">Two-spot</string>
+    <string name="mode_multi">Multi-spot</string>
+    <string name="mode_joystick">Joystick</string>
+    <string name="speed">Speed</string>
+    <string name="realistic">Realistic mode (speed varies ±30%)</string>
+    <string name="loops">Loops</string>
+    <string name="clear">Clear</string>
+    <string name="stop">Stop</string>
+    <string name="stop_restore">Stop &amp; restore real GPS</string>
+    <string name="float_joystick">Floating joystick</string>
+    <string name="notif_channel">Location changer status</string>
+    <string name="notif_title">PlaceShift is changing your location</string>
+    <string name="state_moving">Moving</string>
+    <string name="state_paused">Paused</string>
+    <string name="state_joystick">Joystick</string>
+    <string name="err_not_mock_app">PlaceShift is not selected as the mock location app. Open Developer options → Select mock location app → PlaceShift.</string>
+    <string name="setup_title">One-time setup</string>
+    <string name="setup_body">To change your location, Android needs PlaceShift set as the mock location app:\n\n1. Open Settings → About phone (Software information on Samsung) and tap “Build number” 7 times to unlock Developer options.\n\n2. Open Settings → Developer options → “Select mock location app” and choose PlaceShift.\n\n3. Turn Location on, come back here and pick a spot.\n\nNo account, no sign-in and no payments. PlaceShift is free.</string>
+    <string name="open_dev_options">Open Developer options</string>
+    <string name="open_about_phone">About phone</string>
+    <string name="later">Later</string>
+    <string name="about_body">PlaceShift 1.0.0\n\nA free GPS location changer for Android: Teleport, Jump Teleport, Two-spot, Multi-spot and Joystick movement, with speed control, realistic mode, favorites, history and GPX import/export.\n\nNo account, no ads, no subscriptions. Everything stays on your phone.\n\nMap data © OpenStreetMap contributors.\n\nMade by SadiqTbh · www.sadiqtbh.dev</string>
+</resources>

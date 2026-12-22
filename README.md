@@ -91,4 +91,11 @@ MIT — see [LICENSE](LICENSE).
 
 Source: this repository. Issues and feedback welcome.
 
-Built by **Yeasin Arafat Sadiq**, software developer — https://sadiqtbh.dev · All apps: https://sadiqtbh.dev/apps
+---
+
+## 👨‍💻 Developer & Attribution
+
+Developed by **Yeasin Arafat Sadiq**  
+🌐 **Official Website**: [https://sadiqtbh.dev/apps/placeshift](https://sadiqtbh.dev/apps/placeshift)  
+👨‍💻 **Developer Portfolio**: [https://www.sadiqtbh.dev](https://www.sadiqtbh.dev)  
+🐙 **GitHub Profile**: [@sadiqtbh](https://github.com/sadiqtbh)

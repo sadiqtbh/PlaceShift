@@ -30,6 +30,13 @@ Android app (Gradle). Requires Android Studio or the Android SDK with JDK 17.
 
 Release builds need your own signing keystore — none is included in this repository. See `keystore.properties.example` for the expected format.
 
+## Official links
+
+- Official page: https://sadiqtbh.dev/andriod/PlaceShift
+- App page: https://sadiqtbh.dev/apps/placeshift
+- APKPure (Android): https://apkpure.com/placeshift/com.sadiqtbh.placeshift
+- APK.com (Android): https://placeshift.apk.com
+
 ## Privacy
 
 No account. No ads. No subscription. Works on-device.

@@ -26,6 +26,16 @@ Paid GPS spoofers want a subscription to move a pin — PlaceShift is free, with
 
 ## Features
 
+**Core features at a glance:**
+
+- **Teleport** to any place instantly, or **jump** between saved points
+- **Two-spot and multi-spot routes** with loops
+- **Floating joystick** to steer freely over other apps
+- **Adjustable speed** from walking to driving, with **realistic mode**
+- **Favorites, recent places and GPX route import/export**
+- **Cooldown timer**, and **one tap back to your real GPS**
+- Free, with **no account, no ads and no subscription** — works on-device
+
 ### 1. Teleport / Jump
 
 Search a place or enter coordinates and move your virtual location there.
@@ -48,11 +58,25 @@ Two-spot and multi-spot routes with loops — your route, your pace.
 
 ### 3. Floating joystick
 
-Move freely with the floating joystick, with speed and cooldown controls.
+Steer freely with a floating joystick that stays on top of other apps, so
+you can move your virtual location without leaving the app you are using.
 
-### 4. Favorites, history, GPX
+### 4. Favorites, recent places, GPX
 
-Save favorite places, revisit history, and import GPX routes. No account, no ads, no subscriptions, on-device.
+Save favorite places, jump back to recent places, and import or export
+routes as GPX files.
+
+### 5. Speed, realistic mode and cooldown
+
+Adjust your movement speed from walking to driving, turn on realistic mode
+for more natural movement, and keep an eye on the cooldown timer after a
+big jump.
+
+### 6. One tap back to your real GPS
+
+Done exploring? Stop with one tap and your device goes straight back to
+reporting your real GPS location. No account, no ads, no subscriptions —
+PlaceShift works on-device.
 
 ## Download
 

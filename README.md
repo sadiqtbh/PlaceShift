@@ -2,8 +2,7 @@
 
 <img src="https://sadiqtbh.dev/assets/app-icons/placeshift.webp" alt="PlaceShift icon" width="128" height="128" />
 
-# PlaceShift
-
+# [Open Source] PlaceShift
 **Free Android GPS location changer with routes, loops and joystick.**
 
 Paid GPS spoofers want a subscription to move a pin — PlaceShift is free, with no account and no ads.
